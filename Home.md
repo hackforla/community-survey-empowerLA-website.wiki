@@ -8,10 +8,10 @@ The Department of Neighborhood Empowerment partnered with Hack for LA to connect
 
 ### What is Project?
 
-[ADD SHORT DESCRIPTION]
+Develop Surveys and Workshop for Citizens and Organization Stakeholders
 
 ### Why do it? 
-[ADD SHORT WHY]
+The City of Los Angeles and Hack for LA are committed to using Human Centered Design principles to support more inclusive communities and community resources.
  
 ### Hasn't it been done already?
 [ADD SHORT ...]
