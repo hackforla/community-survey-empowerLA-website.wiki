@@ -1,10 +1,10 @@
-# Welcome to the Community Survey Empowerment Wiki!
+# Welcome to the Community Survey Empowerment Website Wiki!
 
 ## Project Definition
 
 The Department of Neighborhood Empowerment partnered with Hack for LA to connect with members of Neighborhood Councils and constituents in their communities in order to prioritize features and improvements.
 
-## Introduction To The Community Survey - Empowerment Website Project
+## Introduction To The Project
 
 ### What is Project?
 
