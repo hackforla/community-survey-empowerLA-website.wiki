@@ -6,6 +6,9 @@
 
 [The Team](The-Team)
 
+## Our Process
+[Process](Process)
+
 ## Information
 [Resources](Resources)
 
