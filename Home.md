@@ -1,14 +1,12 @@
-**_DRAFT NOT YET FILLED OUT_**. -- see the [Civic Tech Index wiki](https://github.com/civictechindex/CTI-website-frontend/wiki) for a working example.
-
 # Welcome to the Community Survey Empowerment Wiki!
 
 ## Project Definition
 
-[ADD DEFINITION]
+The Department of Neighborhood Empowerment partnered with Hack for LA to connect with members of Neighborhood Councils and constituents in their communities in order to prioritize features and improvements.
 
-## Introduction To The Project
+## Introduction To The Community Survey - Empowerment Website Project
 
-### What is [REPLACE WITH YOUR WIKI NAME]?
+### What is Project?
 
 [ADD SHORT DESCRIPTION]
 
