@@ -17,7 +17,6 @@
 - Delivery
   - [ArcGIS Survey](https://survey123.arcgis.com/share/89b7e03aaf254440b5a1ce54e3634a3f) (Link no longer active)
 - Results
-  - [Empower Redesign Next Step notes (11/9/2020)](https://docs.google.com/document/d/1grfjlMcyoQnJGSIwZfcxEeyIkIHyo7u9ma52XV1Ikyg/edit)
   - [EmpowerLA Redesign workshop - notes](https://docs.google.com/document/d/1rO3VrnHTiKglOn-OBDM1Tu1uwp_89EYq9ZwIuTZ2rcE/edit)
 
 ## Workshop
@@ -32,3 +31,4 @@
 - Workshop Exit Survey
   - [Hack for LA Workshop feedback Google form (4/14/2020)](https://docs.google.com/forms/d/1LlWRWOBiYlatwdzPpxoBciY-QiNwfTCSQpwqqVbciNA/edit)
 - Delivery of Results/Reporting (edited) 
+  - [Empower Redesign Next Step notes (11/9/2020)](https://docs.google.com/document/d/1grfjlMcyoQnJGSIwZfcxEeyIkIHyo7u9ma52XV1Ikyg/edit)
