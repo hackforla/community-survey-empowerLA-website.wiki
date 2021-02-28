@@ -1,9 +1,21 @@
 ## Information session
 - Messaging
   - [EmpowerLA.org Information Session Announcement Blast (8/31/2020)](https://docs.google.com/document/d/15JaLGWIByGUR-Mcpj3tAEy1ex_8zjebvQjUgIyd9hdA/edit)
+- Agenda
   - [Information Session Agenda (8/18/2020)](https://docs.google.com/document/d/17pS-F9R1l4ItPFPFpKk1HEdLUT8Zu_Ff291hXGvsEJE/edit)
-- Design
 - Delivery
+
+## Survey
+- Messaging
+  - [Landing Page for Survey Invitation](https://empowerla.org/redesign/)
+- Design
+  - [EmpowerLA Redesign User Survey - blank](https://docs.google.com/document/d/1oNmFRZQiNAjpGh1sFtRIFl2lhHz5uLvcmd_90GadiQ4/edit)
+  - [Hack for LA Workshop feedback Google form (4/14/2020)](https://docs.google.com/forms/d/1LlWRWOBiYlatwdzPpxoBciY-QiNwfTCSQpwqqVbciNA/edit)
+- Delivery
+  - [INSERT LINK TO VIDEO HERE]
+- Results
+  - [Empower Redesign Next Step notes (11/9/2020)](https://docs.google.com/document/d/1grfjlMcyoQnJGSIwZfcxEeyIkIHyo7u9ma52XV1Ikyg/edit)
+  - [EmpowerLA Redesign workshop - notes](https://docs.google.com/document/d/1rO3VrnHTiKglOn-OBDM1Tu1uwp_89EYq9ZwIuTZ2rcE/edit)
 
 ## Workshop
 - Messaging for Participants
@@ -15,13 +27,3 @@
 - Delivery of Facilitator Training
 - Delivery of Workshop
 - Delivery of Results/Reporting (edited) 
-  - 
-## Survey
-- Messaging
-- Design
-  - [EmpowerLA Redesign User Survey - blank](https://docs.google.com/document/d/1oNmFRZQiNAjpGh1sFtRIFl2lhHz5uLvcmd_90GadiQ4/edit)
-  - [Hack for LA Workshop feedback Google form (4/14/2020)](https://docs.google.com/forms/d/1LlWRWOBiYlatwdzPpxoBciY-QiNwfTCSQpwqqVbciNA/edit)
-- Delivery
-- Results
-  - [Empower Redesign Next Step notes (11/9/2020)](https://docs.google.com/document/d/1grfjlMcyoQnJGSIwZfcxEeyIkIHyo7u9ma52XV1Ikyg/edit)
-  - [EmpowerLA Redesign workshop - notes](https://docs.google.com/document/d/1rO3VrnHTiKglOn-OBDM1Tu1uwp_89EYq9ZwIuTZ2rcE/edit)
