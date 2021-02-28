@@ -1,3 +1,7 @@
+## Project Discovery
+- Notes
+  - [EmpowerLA Redesign workshop - notes](https://docs.google.com/document/d/1rO3VrnHTiKglOn-OBDM1Tu1uwp_89EYq9ZwIuTZ2rcE/edit)
+
 ## Information session
 - Messaging
   - [EmpowerLA.org Information Session Announcement Blast (8/31/2020)](https://docs.google.com/document/d/15JaLGWIByGUR-Mcpj3tAEy1ex_8zjebvQjUgIyd9hdA/edit)
@@ -10,14 +14,11 @@
 - Messaging
   - [NEWSLETTER INVITATION COPY]
   - [Landing Page for Survey Invitation](https://empowerla.org/redesign/)
-  
 - Design
   - [EmpowerLA Redesign User Survey - DRAFT](https://docs.google.com/document/d/1oNmFRZQiNAjpGh1sFtRIFl2lhHz5uLvcmd_90GadiQ4/edit)
-
 - Delivery
   - [ArcGIS Survey](https://survey123.arcgis.com/share/89b7e03aaf254440b5a1ce54e3634a3f) (Link no longer active)
 - Results
-  - [EmpowerLA Redesign workshop - notes](https://docs.google.com/document/d/1rO3VrnHTiKglOn-OBDM1Tu1uwp_89EYq9ZwIuTZ2rcE/edit)
 
 ## Workshop
 - Messaging for Participants
