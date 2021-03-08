@@ -37,3 +37,10 @@
   - [SURVEY RESULTS] (if exists)
 - Delivery of Results/Reporting (edited) 
   - [Empower Redesign Next Step notes (11/9/2020)](https://docs.google.com/document/d/1grfjlMcyoQnJGSIwZfcxEeyIkIHyo7u9ma52XV1Ikyg/edit)
+
+
+## Uncategorized
+
+Need access to the following links:
+-[Survey Doc](https://docs.google.com/spreadsheets/d/1vRe9JBVyUCr6D_rhogKDnsLrku8e2sF9ZAe1D__SSkM/edit#gid=1663897164)
+-[Drive folder](https://drive.google.com/drive/folders/1MQnUWv-AzeX0-XFAer8lQrxXe04YCkSw)
