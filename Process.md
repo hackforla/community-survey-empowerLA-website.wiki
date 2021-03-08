@@ -29,10 +29,14 @@
   - [Discovery Workshop UX Volunteer Roles (10/7/2020)](https://docs.google.com/spreadsheets/d/17HhLzdCQV5VEJq_vjk02zZKiOIJb-NT_Z93YnJNGlZU/edit#gid=1913171198)
 - Design of Facilitator Training
   - [Facilitation Guide - Website Redesign Workshop (9/29/2020)](https://docs.google.com/document/d/1U0XzMI7KHM-ZG6CAFBz83SWITeyQioGlIcjWrdNxSkM/edit)
+  - [Possible Duplicate Facilitation Guide](https://docs.google.com/document/d/1U0XzMI7KHM-ZG6CAFBz83SWITeyQioGlIcjWrdNxSkM/edit)
 - Delivery of Facilitator Training
   - [SLIDE DECK]
 - Delivery of Workshop
   - [LOGISTICS NOTES]
+  - [Meeting Attendance (9/25/2020)](https://docs.google.com/spreadsheets/d/1CRd7BRUhjh14L6zLTuF-X-9bCcbEJnjvlVbQpDe9r7Q/edit#gid=0)
+  - [Volunteer Role sign up](https://docs.google.com/spreadsheets/d/17HhLzdCQV5VEJq_vjk02zZKiOIJb-NT_Z93YnJNGlZU/edit#gid=0)
+  - [Workshop Volunteer Roles (9/29/2020)](https://docs.google.com/spreadsheets/d/17HhLzdCQV5VEJq_vjk02zZKiOIJb-NT_Z93YnJNGlZU/edit#gid=1913171198)
 - Workshop Exit Survey
   - [SURVEY RESULTS] (if exists)
 - Delivery of Results/Reporting (edited) 
@@ -42,5 +46,6 @@
 ## Uncategorized
 
 Need access to the following links:
+
 -[Survey Doc](https://docs.google.com/spreadsheets/d/1vRe9JBVyUCr6D_rhogKDnsLrku8e2sF9ZAe1D__SSkM/edit#gid=1663897164)
 -[Drive folder](https://drive.google.com/drive/folders/1MQnUWv-AzeX0-XFAer8lQrxXe04YCkSw)
