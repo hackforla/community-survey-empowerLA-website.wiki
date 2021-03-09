@@ -45,6 +45,7 @@
   - [SURVEY RESULTS] (if exists)
 - Delivery of Results/Reporting (edited) 
   - [Empower Redesign Next Step notes (11/9/2020)](https://docs.google.com/document/d/1grfjlMcyoQnJGSIwZfcxEeyIkIHyo7u9ma52XV1Ikyg/edit)
+  - [Meeting Notes 10/2](https://docs.google.com/document/d/1cmEAe-ZZ2LMTQk8e201wGphprLrRuLki2CEsNVXWij4/edit?usp=sharing)
 
 
 ## Uncategorized
