@@ -2,7 +2,7 @@
 - Notes
   - [EmpowerLA Redesign workshop - notes](https://docs.google.com/document/d/1rO3VrnHTiKglOn-OBDM1Tu1uwp_89EYq9ZwIuTZ2rcE/edit)
 
--Guides
+- Guides
   - [Board Members Basics](https://drive.google.com/file/d/1t-Aq-LB8aCcy87KGjIdhTxCzkXrkYwf1/view?usp=sharing)
 
 ## Information session
