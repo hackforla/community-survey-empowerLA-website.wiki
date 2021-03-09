@@ -2,6 +2,9 @@
 - Notes
   - [EmpowerLA Redesign workshop - notes](https://docs.google.com/document/d/1rO3VrnHTiKglOn-OBDM1Tu1uwp_89EYq9ZwIuTZ2rcE/edit)
 
+-Guides
+  - [Board Members Basics](https://drive.google.com/file/d/1t-Aq-LB8aCcy87KGjIdhTxCzkXrkYwf1/view?usp=sharing)
+
 ## Information session
 - Messaging
   - [EmpowerLA.org Information Session Announcement Blast (8/31/2020)](https://docs.google.com/document/d/15JaLGWIByGUR-Mcpj3tAEy1ex_8zjebvQjUgIyd9hdA/edit)
@@ -19,6 +22,7 @@
 - Delivery
   - [ArcGIS Survey](https://survey123.arcgis.com/share/89b7e03aaf254440b5a1ce54e3634a3f) (Link no longer active)
 - Results
+  - [Survey Results](https://lahub.maps.arcgis.com/apps/opsdashboard/index.html#/ade6600900c34ea18e6e02915b885d15)
 
 ## Workshop
 - Messaging for Participants/Volunteers
