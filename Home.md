@@ -8,7 +8,7 @@ The Department of Neighborhood Empowerment partnered with Hack for LA to connect
 
 ### What is Project?
 
-Develop Surveys and Workshop for Citizens and Organization Stakeholders
+Develop Surveys and Workshop for Citizens and Organization Stakeholders with Hack for LA's partner [Super by Design](http://superbydesign.io)
 
 ### Why do it? 
 The City of Los Angeles and Hack for LA are committed to using Human Centered Design principles to support more inclusive communities and community resources.
