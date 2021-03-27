@@ -23,6 +23,7 @@
   - [ArcGIS Survey](https://survey123.arcgis.com/share/89b7e03aaf254440b5a1ce54e3634a3f) (Link no longer active)
 - Results
   - [Survey Results](https://lahub.maps.arcgis.com/apps/opsdashboard/index.html#/ade6600900c34ea18e6e02915b885d15)
+  - [Survey Results : Direct Export - Limited Access](https://docs.google.com/spreadsheets/d/13GnFy6LMrG-LCRPHlGGkpjooXuSQDCSzu2xzgzQkg5Y/edit#gid=1663897164)
 
 ## Workshop
 - Messaging for Participants/Volunteers
