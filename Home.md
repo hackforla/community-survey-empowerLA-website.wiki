@@ -21,4 +21,4 @@ The City of Los Angeles and Hack for LA are committed to using Human Centered De
 
 ## Project One Sheet
 
-You can access our [project one sheet here]().
+You can access our [project one sheet here](https://docs.google.com/document/d/1rGPHNzKv-fXr6_yc0PKDtX2TdrcB6AezUatbp9yLf18/edit).
