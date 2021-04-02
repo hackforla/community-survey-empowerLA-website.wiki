@@ -19,9 +19,11 @@
 ## Survey
 - Messaging
   - [NEWSLETTER INVITATION COPY]
+  - [Landing Page Draft](https://docs.google.com/document/d/1W7ZFS1hw5AO6P7IseKa0TopKkshmI30qN7um1Yhg07Q/edit)
   - [Landing Page for Survey Invitation](https://empowerla.org/redesign/)
 - Design
   - [EmpowerLA Redesign User Survey - DRAFT](https://docs.google.com/document/d/1oNmFRZQiNAjpGh1sFtRIFl2lhHz5uLvcmd_90GadiQ4/edit)
+  - [Comms + Logistics Schedule - Survey/Discovery Workshop](https://docs.google.com/spreadsheets/d/1NQ10hePmuQ3hLwnF5fIuTlMpj-YOOmKNCpVXMQifBoU/edit#gid=0)
 - Delivery
   - [ArcGIS Survey](https://survey123.arcgis.com/share/89b7e03aaf254440b5a1ce54e3634a3f) (Link no longer active)
 - Results
