@@ -4,7 +4,7 @@
 
 The Department of Neighborhood Empowerment partnered with Hack for LA to connect with members of Neighborhood Councils and constituents in their communities in order to prioritize features and improvements.
 
-## Introduction To The Project
+## Introduction to the Project
 
 ### What is this Project?
 
