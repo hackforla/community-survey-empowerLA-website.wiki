@@ -6,7 +6,7 @@ The Department of Neighborhood Empowerment partnered with Hack for LA to connect
 
 ## Introduction To The Project
 
-### What is Project?
+### What is this Project?
 
 Develop Surveys and Workshop for Citizens and Organization Stakeholders with Hack for LA's partner [Super by Design](http://superbydesign.io)
 
