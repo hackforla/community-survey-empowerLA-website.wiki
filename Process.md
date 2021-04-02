@@ -5,6 +5,9 @@
 - Guides
   - [Board Members Basics](https://drive.google.com/file/d/1t-Aq-LB8aCcy87KGjIdhTxCzkXrkYwf1/view?usp=sharing)
 
+- One Sheet
+  - [One Sheet - DRAFT](https://docs.google.com/document/d/1rGPHNzKv-fXr6_yc0PKDtX2TdrcB6AezUatbp9yLf18/edit)
+
 ## Information session
 - Messaging
   - [EmpowerLA.org Information Session Announcement Blast (8/31/2020)](https://docs.google.com/document/d/15JaLGWIByGUR-Mcpj3tAEy1ex_8zjebvQjUgIyd9hdA/edit)
