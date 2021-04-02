@@ -10,6 +10,11 @@ The Department of Neighborhood Empowerment partnered with Hack for LA to connect
 
 Develop Surveys and Workshop for Citizens and Organization Stakeholders with Hack for LA's partner [Super by Design](http://superbydesign.io)
 
+
+[Watch our lightning talk from Brigade Congress 2020](https://www.youtube.com/watch?v=TgAqb5jcSoY&list=PL65XgbSILalVD81qt-I_vfUJLEjhfdmXh&index=6&t=1s)
+
+Download our [slide deck](https://docs.google.com/presentation/d/1tfYUw0RrPOlhxAVDgMBzpuLSqliMLcw0Y1tCKGtLXOA/edit#slide=id.g9e2fd1b862_1_90) from the talk
+
 ### Why do it? 
 The City of Los Angeles and Hack for LA are committed to using Human Centered Design principles to support more inclusive communities and community resources.
  
