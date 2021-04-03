@@ -53,6 +53,8 @@
 - Delivery of Results/Reporting (edited) 
   - [Empower Redesign Next Step notes (11/9/2020)](https://docs.google.com/document/d/1grfjlMcyoQnJGSIwZfcxEeyIkIHyo7u9ma52XV1Ikyg/edit)
   - [Meeting Notes 10/2](https://docs.google.com/document/d/1cmEAe-ZZ2LMTQk8e201wGphprLrRuLki2CEsNVXWij4/edit?usp=sharing)
+  - [Survey Results Summary](https://drive.google.com/drive/u/0/folders/1GHBK2BmAulxB3T8asHl_kCiJZ5UT0aSP)
+  - [Next Steps Proposal](https://drive.google.com/drive/u/0/folders/1GHBK2BmAulxB3T8asHl_kCiJZ5UT0aSP)
 
 - Brigade Conference
   - [Slide Deck](https://docs.google.com/presentation/d/1tfYUw0RrPOlhxAVDgMBzpuLSqliMLcw0Y1tCKGtLXOA/edit#slide=id.ga37927f1df_0_76)
