@@ -9,8 +9,9 @@
 | Rachel Parker-Chavez | Business Designer                                                           | _Super By Design_     |
 | John Ritchey         | 311 Product Manager                                                         | _Hack for LA_         |
 | Peter Plass          | Product Manager                                                             | _Hack for LA_         |
-<center>
 
+
+<div align="center">
 
 **Discovery Workshop Staff**
 |        Name       | Organization |
@@ -27,3 +28,4 @@
 | Jasmine Elbarbary | _Hack for LA_  |
 | Freddy Cupen-Ames | _Hack for LA_  |
 | John Darnell      | _Hack for LA_  |
+</div>
