@@ -48,7 +48,7 @@
   - [Volunteer Role sign up](https://docs.google.com/spreadsheets/d/17HhLzdCQV5VEJq_vjk02zZKiOIJb-NT_Z93YnJNGlZU/edit#gid=0)
   - [Workshop Volunteer Roles (9/29/2020)](https://docs.google.com/spreadsheets/d/17HhLzdCQV5VEJq_vjk02zZKiOIJb-NT_Z93YnJNGlZU/edit#gid=1913171198)
 - Workshop Artifacts
-  - [Recordings](https://drive.google.com/drive/folders/1MQnUWv-AzeX0-XFAer8lQrxXe04YCkSw) of Workshop including Breakouts - **CURRENT NOT PUBLICLY ACCESSIBLE**
+  - [Recordings](https://drive.google.com/drive/folders/1MQnUWv-AzeX0-XFAer8lQrxXe04YCkSw) of Workshop including Breakouts 
 - Delivery of Results/Reporting (edited) 
   - [Empower Redesign Next Step notes (11/9/2020)](https://docs.google.com/document/d/1grfjlMcyoQnJGSIwZfcxEeyIkIHyo7u9ma52XV1Ikyg/edit)
   - [Meeting Notes 10/2](https://docs.google.com/document/d/1cmEAe-ZZ2LMTQk8e201wGphprLrRuLki2CEsNVXWij4/edit?usp=sharing)
