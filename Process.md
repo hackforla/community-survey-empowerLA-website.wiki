@@ -48,7 +48,13 @@
   - [Volunteer Role sign up](https://docs.google.com/spreadsheets/d/17HhLzdCQV5VEJq_vjk02zZKiOIJb-NT_Z93YnJNGlZU/edit#gid=0)
   - [Workshop Volunteer Roles (9/29/2020)](https://docs.google.com/spreadsheets/d/17HhLzdCQV5VEJq_vjk02zZKiOIJb-NT_Z93YnJNGlZU/edit#gid=1913171198)
 - Workshop Artifacts
-  - [Recordings](https://drive.google.com/drive/folders/1MQnUWv-AzeX0-XFAer8lQrxXe04YCkSw) of Workshop including Breakouts 
+  - Recordings of Workshop - Main Room
+    [Video 1](https://us02web.zoom.us/rec/play/TSvRf7btTYEldKOrpmz9ue7G9cISddPHZ0AW3ecIQFrnFoWimm-xtJieSkdXq7hbyVlX1vISM9mBBGbx.Lpz0-dXIB1Y1NlI5)
+    [Video 2](https://us02web.zoom.us/rec/play/VFk26k_bV4cToX_oy-EEhBi51foXzkpGEgc8b0nsj26DxxQ-vldTsFgjHzPLHNa3bZzY6FTucP9GNZfi.M65hctU8A7bUpBIE)
+  - [Recordings of Workshop - Breakouts](https://drive.google.com/drive/folders/1MQnUWv-AzeX0-XFAer8lQrxXe04YCkSw)
+
+   
+
 - Delivery of Results/Reporting (edited) 
   - [Empower Redesign Next Step notes (11/9/2020)](https://docs.google.com/document/d/1grfjlMcyoQnJGSIwZfcxEeyIkIHyo7u9ma52XV1Ikyg/edit)
   - [Meeting Notes 10/2](https://docs.google.com/document/d/1cmEAe-ZZ2LMTQk8e201wGphprLrRuLki2CEsNVXWij4/edit?usp=sharing)
