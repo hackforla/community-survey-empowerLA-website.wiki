@@ -14,7 +14,7 @@
 - Agenda
   - [Information Session Agenda (8/18/2020)](https://docs.google.com/document/d/17pS-F9R1l4ItPFPFpKk1HEdLUT8Zu_Ff291hXGvsEJE/edit)
 - Delivery
-    - [INSERT LINK TO VIDEO HERE]
+    - [Discovery Workshop Information Session](https://us02web.zoom.us/rec/play/TSvRf7btTYEldKOrpmz9ue7G9cISddPHZ0AW3ecIQFrnFoWimm-xtJieSkdXq7hbyVlX1vISM9mBBGbx.Lpz0-dXIB1Y1NlI5)
 
 ## Survey
 - Messaging
